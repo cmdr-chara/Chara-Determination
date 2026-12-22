@@ -1,0 +1,56 @@
+# Chara · Determination
+mode = "dark"
+
+accent = "#ff5366"
+selection = "#61243c"
+muted = "#aa8a9b"
+
+background = "#150f19"
+dark_background = "#100b13"
+darker_background = "#0b070f"
+lighter_background = "#291b2a"
+
+foreground = "#eedfe6"
+dark_foreground = "#bca2b4"
+light_foreground = "#f8e9ef"
+bright_foreground = "#fff4ec"
+
+red = "#ff6271"
+green = "#9cdaa8"
+yellow = "#ffc688"
+orange = "#ff906f"
+blue = "#a9b7fa"
+magenta = "#e698d6"
+cyan = "#81d6d5"
+brown = "#b18379"
+
+bright_red = "#ff8992"
+bright_green = "#bcf1b6"
+bright_yellow = "#ffdda3"
+bright_blue = "#c5ceff"
+bright_magenta = "#ffb9e4"
+bright_cyan = "#adf2ec"
+
+hyprland_active_border = "rgba(ff5366ff) rgba(b395f3ff) 45deg"
+
+# ANSI terminals and tools using the Omarchy 3 color format.
+cursor = "#fff4ec"
+selection_foreground = "#fff4ec"
+selection_background = "#61243c"
+
+color0 = "#291b2a"
+color1 = "#ff6271"
+color2 = "#9cdaa8"
+color3 = "#ffc688"
+color4 = "#a9b7fa"
+color5 = "#e698d6"
+color6 = "#81d6d5"
+color7 = "#eedfe6"
+color8 = "#aa8a9b"
+color9 = "#ff8992"
+color10 = "#bcf1b6"
+color11 = "#ffdda3"
+color12 = "#c5ceff"
+color13 = "#ffb9e4"
+color14 = "#adf2ec"
+color15 = "#fff4ec"

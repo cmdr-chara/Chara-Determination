@@ -1,0 +1,14 @@
+# Chara · Determination
+[Unit]
+Description=Chara · Interactive wallpaper for Omarchy
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 "%h/.local/share/chara-determination/live.py"
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

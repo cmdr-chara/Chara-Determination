@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Chara · Original and Eclipse</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #100d16; color: #fff4f6; font: 16px/1.45 "Segoe UI", system-ui, sans-serif }
+    main { width: min(94%, 1260px, 144vh); margin: clamp(20px, 4vh, 58px) auto }
+    header, footer { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 20px }
+    h1 { font-size: clamp(28px, 4vw, 44px); letter-spacing: -.04em; line-height: 1.1; margin: 0 }
+    p { color: #c7bfcc; margin: 0 }
+    header { margin-bottom: 24px }
+    a { color: #ff9299; text-decoration: none }
+    a:hover { color: #fff4f6 }
+    a:focus-visible { outline: 3px solid #ff6a74; outline-offset: 3px }
+    .variant { display: grid; grid-template-columns: 19% 1fr; align-items: center; margin: 12px 0; font-size: clamp(17px, 2.4vw, 30px); color: inherit; font-weight: 650 }
+    .variant:hover { color: #ff919a }
+    small { display: block; color: #ff737d; font: 600 14px ui-monospace, monospace; margin-bottom: 6px }
+    img { display: block; width: 100%; aspect-ratio: 3.25; object-fit: cover; border-radius: 8px }
+    footer { border-top: 1px solid #352938; padding-top: 16px; margin-top: 24px; font-size: 14px }
+    @media(max-width: 700px) {
+      .variant { display: block }
+      small { display: inline; margin-right: 10px }
+      img { aspect-ratio: 1.9; margin-top: 8px }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Chara’s eyes</h1>
+      <p>Choose an expression to open the interactive preview.</p>
+    </header>
+    <a class="variant" href="wallpaper/index.html?preview&amp;character=chara">
+      <span><small>01</small>Original</span>
+      <img src="backgrounds/0-determination.png" alt="Red irises with bright reflections">
+    </a>
+    <a class="variant" href="wallpaper/index.html?preview&amp;character=eclipse">
+      <span><small>02</small>Eclipse</span>
+      <img src="backgrounds/1-abyss.png" alt="Black pupils surrounded by rings of red light">
+    </a>
+    <footer>
+      <a href="Characters.html">← All characters</a>
+      <a href="GUIDE.txt">Controls and setup ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

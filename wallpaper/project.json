@@ -1,0 +1,30 @@
+{
+  "title": "Chara · Determination",
+  "description": "Click an eye to switch characters. Click the cheek or hair to toggle a transformation. The wallpaper remembers your choice for each character.",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "contentrating": "Everyone",
+  "general": {
+    "supportsaudioprocessing": false,
+    "properties": {
+      "gaze": { "order": 2, "text": "Eye movement", "type": "slider", "value": 90, "min": 0, "max": 100, "editable": true },
+      "parallax": { "order": 3, "text": "Camera movement", "type": "slider", "value": 70, "min": 0, "max": 100, "editable": true },
+      "embers": { "order": 4, "text": "Sparks and particles", "type": "slider", "value": 78, "min": 0, "max": 100, "editable": true },
+      "light": { "order": 5, "text": "Glow", "type": "slider", "value": 76, "min": 0, "max": 100, "editable": true },
+      "character": { "order": 0, "text": "Character", "type": "combo", "value": "chara", "options": [
+        { "label": "Chara", "value": "chara" },
+        { "label": "Facing Demons", "value": "demons" },
+        { "label": "StoryFell Chara", "value": "storyfell" }
+      ] },
+      "expression": { "order": 1, "text": "Chara's eyes", "type": "combo", "value": "natural", "options": [
+        { "label": "Original", "value": "natural" },
+        { "label": "Eclipse · Red", "value": "eclipse" }
+      ] },
+      "interact": { "order": 6, "text": "Click to switch characters or transformations", "type": "bool", "value": true },
+      "swapStory": { "order": 7, "text": "Chara · Click to switch to StoryFell", "type": "bool", "value": false },
+      "demonshadow": { "order": 8, "text": "Facing Demons · Shadow", "type": "bool", "value": true },
+      "blackrose": { "order": 9, "text": "StoryFell · Black Rose", "type": "bool", "value": false }
+    }
+  }
+}

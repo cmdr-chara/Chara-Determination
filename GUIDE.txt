@@ -1,0 +1,164 @@
+CHARA  /  DETERMINATION
+
+Extract the entire project folder and open Characters.html to choose a
+portrait. Open Preview.html for a guided demo. Move your pointer to take
+control. Demo.mp4 shows all three characters in a silent 15-second video.
+
+Open Characters.png to compare the three portraits or Irises.html to compare
+Chara's two expressions. Facing-Demons.html opens with Shadow off. Click
+the cheek or hair to turn it on. The guided demo shows both versions.
+Storyfell.html opens the StoryFell preview. The previews leave your desktop
+unchanged.
+
+In Transformation.html, click to switch from Chara to StoryFell. Click again
+to reverse the transition, even while it is in progress.
+
+DESKTOP CONTROLS
+
+  Move the pointer to guide the eyes. Left-click an empty area of the desktop.
+
+  Click an eye             Switch to the next character.
+  Click the cheek or hair  Toggle the current character's transformation.
+
+  Chara            Switch between the original eyes and Eclipse.
+  Facing Demons    Toggle Shadow. It starts on the first time you open it.
+  StoryFell Chara  Toggle Black Rose. The eyes close and reopen with red
+                   and gold irises. A thorny rose blooms beneath the eye.
+
+  Each transformation stays active until you click outside the eyes again.
+  The wallpaper remembers the character and individual transformations for
+  each display across restarts. The cycle starts with Chara, then moves
+  through Facing Demons and StoryFell before returning to Chara.
+
+  To use the transition from Transformation.html on your desktop, enable
+  “Chara · Click to switch to StoryFell” in Wallpaper Engine. For Chara Live,
+  set swapStory to true in settings.js. With Chara selected, click outside
+  the eyes to switch between Chara and StoryFell. You can still select
+  Eclipse from the “Chara's eyes” menu in Wallpaper Engine.
+
+  Portrait displays center the crop on the larger eye. Landscape displays
+  show both eyes.
+
+OPTIONAL TRANSFORMATION  /  TWO CUSTOM PORTRAITS
+
+  Add two images of your own to enable a fourth character. Click outside
+  the eyes to switch between the two images. The project includes no
+  artwork for this character.
+
+  Save the images as form-base.png and form-alternate.png in the wallpaper
+  folder. Open settings.js in the same folder and replace the line starting
+  with forms with a setting like this one.
+
+    forms: { eyes: [[0.43, 0.21], [0.57, 0.21]] },
+
+  Each pair gives the position of one eye in the first image. Coordinates
+  range from 0 to 1, measured from the left and top edges respectively.
+  Reload the wallpaper and click an eye on StoryFell to reach the new pair.
+
+  If Chara Live is already installed, rerun the installer to copy the images.
+  Update the forms setting in ~/.local/share/chara-determination/settings.js
+  as well, then restart the user service as described below.
+
+WINDOWS  /  WALLPAPER ENGINE
+
+  Start Wallpaper Engine from Steam and double-click Activate-Windows.cmd.
+  By default it sets the wallpaper on monitor 0 and leaves the other displays
+  alone. To apply it to monitor 1, run this command from the project folder.
+
+    .\Activate-Windows.cmd 1
+
+  Keep the wallpaper folder in place. To select a display manually or create
+  a copy in Wallpaper Engine, open the editor and select wallpaper\index.html.
+  To switch back, select your previous wallpaper in the library.
+
+  The properties panel includes “Character”, “Chara's eyes”,
+  “Facing Demons · Shadow” and “StoryFell · Black Rose”. The wallpaper
+  saves desktop clicks immediately, even if the panel still shows its last
+  selection. It restores the most recent choice on restart and follows
+  Wallpaper Engine's frame rate limit.
+
+OMARCHY  /  CHARA LIVE
+
+  Open a terminal in the project folder containing Omarchy.sh. Install
+  these Arch packages if they are missing.
+
+    sudo pacman -S --needed python-gobject gtk-layer-shell webkit2gtk-4.1
+
+  Install and start the interactive wallpaper for the current session.
+
+    bash Omarchy.sh
+
+  To start now and automatically at each login, use this command instead.
+
+    bash Omarchy.sh auto
+
+  The installer starts a systemd user service and selects the Chara Live
+  theme. Each display has its own animation. The wallpaper responds to the
+  pointer in uncovered areas of the desktop. Switching themes closes the
+  live wallpaper windows. The installer leaves your Hyprland files alone.
+
+  Check the service status.
+
+    bash Omarchy.sh status
+
+  Stop the wallpaper and disable automatic startup.
+
+    bash Omarchy.sh stop
+
+  To change the settings, edit ~/.local/share/chara-determination/settings.js
+  and restart the service. Reinstalling preserves this file.
+
+    systemctl --user restart chara-live.service
+
+  Chara Live stores the selection for each display in your state directory.
+  The first display normally uses ~/.local/state/chara-determination/monitor-0.json.
+  Selecting a wallpaper in Omarchy opens its matching variant.
+
+  Theme    ~/.config/omarchy/themes/chara-live
+  Service  ~/.config/systemd/user/chara-live.service
+
+OMARCHY  /  NATIVE VIDEO LOOPS
+
+  To install Chara with Omarchy's built-in wallpaper player, back up any
+  changes in ~/.config/omarchy/themes/chara/ first. Omarchy replaces that
+  directory and applies the theme.
+
+    omarchy theme install https://github.com/cmdr-chara/omarchy-chara-theme.git
+
+  If you have a separate download, you can install from the project folder
+  instead. This script leaves a theme installed by Omarchy untouched.
+
+    bash Omarchy.sh theme
+
+  The Chara theme contains four PNG stills and four silent 9.7-second
+  Full HD H.264 videos. Omarchy can play the loops on supported versions.
+  On battery power or with animations off, you may see a still image.
+  Black Rose appears once per StoryFell loop. Shadow stays on throughout
+  the Facing Demons loop.
+
+  Choose Chara Live for mouse interaction. You can keep both themes and
+  switch between them in the Omarchy theme menu.
+
+  The project root contains colors.toml, preview.png and the backgrounds
+  folder. See omarchy/README.md for the palette and wallpaper guide.
+
+REFERENCES
+
+  https://omarchytheme.com/
+  https://github.com/omacom/omarchy/blob/quattro/docs/theming.md
+  https://help.wallpaperengine.io/en/functionality/cli.html
+  https://docs.wallpaperengine.io/en/web/first/environment.html
+
+CREDITS AND INSPIRATION
+
+  Chara       Video reference by Clara Kraft (@clarakraft)
+              Stronger than You - Chara response Remake (Undertale Animation Parody)
+              https://www.youtube.com/watch?v=qg9IMJKnIAA
+  Eclipse     https://www.tvmaze.com/characters/1001833/glitchtale-chara
+  Facing Demons   The supplied Chara portrait inspired this variant.
+                  Color and battle expression references come from
+                  Facing Demons – Chara Battle (DEVILOVANIA) by the IGB Team.
+                  https://gamejolt.com/games/igb_dv/343813
+  StoryFell   The reference portrait is by Coccix. The community collection
+              below features Coccix's ShiftFell artwork.
+              https://www.pinterest.com/fluffypinklady/shiftfellchara-by-coccix/

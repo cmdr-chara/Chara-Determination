@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="color-scheme" content="dark">
+  <title>Chara · Determination</title>
+  <style>
+    * { box-sizing: border-box; -webkit-user-select:none; user-select:none; }
+    html,body { margin:0; width:100%; height:100%; background:#10050d; overflow:hidden; }
+    canvas { display:block; width:100%; height:100%; touch-action:none; }
+    img { display:none; }
+    output { display:none; font:16px system-ui; color:#ffe9e9; margin:2em; }
+  </style>
+</head>
+<body>
+  <img id="art" src="chara.png" alt="" draggable="false">
+  <canvas id="scene" role="img" aria-label="Click an eye to switch characters. Click the cheek or hair to toggle a transformation."></canvas>
+  <output id="error">Cannot load chara.png. Extract the entire project and reopen index.html.</output>
+  <script src="settings.js?v=13"></script>
+  <script src="cast.js?v=15"></script>
+  <script src="portrait.js?v=15"></script>
+  <script src="motion.js?v=16"></script>
+
+</body>
+</html>
